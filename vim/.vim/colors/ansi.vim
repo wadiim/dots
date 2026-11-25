@@ -24,6 +24,7 @@ hi Search ctermbg=DarkGrey
 hi qfFileName ctermfg=Blue cterm=bold
 hi qfLineNr ctermfg=Grey cterm=bold
 hi Folded ctermbg=DarkGrey
+hi Visual ctermfg=LightGrey ctermbg=DarkGrey
 
 hi Character ctermfg=Green
 hi Comment ctermfg=DarkGrey ctermbg=NONE cterm=italic
